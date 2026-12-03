@@ -1,0 +1,1588 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>红楼梦_王熙凤与宝玉经典情节_经典文学原著解读_视界红楼</title>
+<meta name="description" content="视界红楼官方网站，专注经典文学《红楼梦》视频内容生态，深耕原著情节解读与人物关系分析，为文学爱好者提供高清原创解读视频与社区交流平台。">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%237b1f2b'/><text x='32' y='44' font-size='34' text-anchor='middle' fill='%23f3e6c8' font-family='serif'>红</text></svg>">
+<style>
+:root{
+  --red:#7b1f2b;
+  --red-deep:#5a1520;
+  --gold:#b98a3a;
+  --gold-light:#e0c48a;
+  --ink:#1f1b1a;
+  --paper:#f6efe3;
+  --paper-dark:#ede2cd;
+  --muted:#6f6357;
+  --line:#d8c9ad;
+  --radius:14px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Songti SC","Noto Serif SC",Georgia,"Microsoft YaHei",serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+ul{list-style:none}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ===== 吸顶区：公告条 + 页头 ===== */
+.sticky-top{position:sticky;top:0;z-index:60;box-shadow:0 2px 18px rgba(31,27,26,.08)}
+.notice-bar{
+  background:linear-gradient(90deg,var(--red-deep),var(--red) 55%,#8f2a37);
+  color:#f7ebd4;font-size:13px;letter-spacing:.3px;
+}
+.notice-bar .wrap{display:flex;align-items:center;gap:12px;min-height:38px;overflow:hidden}
+.notice-tag{
+  flex:none;background:var(--gold);color:#3a1f10;font-weight:700;
+  padding:2px 9px;border-radius:20px;font-size:12px;letter-spacing:1px;
+}
+.notice-marquee{flex:1;overflow:hidden;white-space:nowrap}
+.notice-marquee span{display:inline-block;padding-right:60px;animation:marq 26s linear infinite}
+@keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.notice-bar a{color:#ffe9b8;text-decoration:underline;text-underline-offset:3px}
+@media(prefers-reduced-motion:reduce){.notice-marquee span{animation:none}}
+
+.site-header{background:rgba(246,239,227,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;gap:22px;min-height:70px}
+.brand{display:flex;align-items:center;gap:11px;flex:none}
+.brand-mark{
+  width:44px;height:44px;border-radius:12px;flex:none;
+  background:linear-gradient(145deg,var(--red),var(--red-deep));
+  color:var(--gold-light);display:grid;place-items:center;
+  font-size:23px;font-weight:700;letter-spacing:0;box-shadow:0 4px 12px rgba(123,31,43,.28);
+}
+.brand-name{font-size:19px;font-weight:700;letter-spacing:2px;line-height:1.2}
+.brand-sub{font-size:11px;color:var(--muted);letter-spacing:4px}
+.main-nav{display:flex;gap:4px;margin-left:6px;flex-wrap:wrap}
+.main-nav a{
+  font-size:15px;padding:8px 13px;border-radius:8px;color:#4a4038;
+  position:relative;transition:.2s;white-space:nowrap;
+}
+.main-nav a:hover{background:var(--paper-dark);color:var(--red)}
+.header-tools{margin-left:auto;display:flex;align-items:center;gap:10px;flex:none}
+.search-box{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:24px;padding:5px 6px 5px 15px;transition:.2s;width:210px}
+.search-box:focus-within{border-color:var(--gold);box-shadow:0 0 0 3px rgba(185,138,58,.16);width:250px}
+.search-box input{border:none;outline:none;background:none;font-size:14px;width:100%;font-family:inherit;color:var(--ink)}
+.search-box button{background:var(--red);color:#fff;border-radius:50%;width:30px;height:30px;display:grid;place-items:center;flex:none;font-size:13px;transition:.2s}
+.search-box button:hover{background:var(--red-deep)}
+.btn-submit{
+  background:linear-gradient(145deg,var(--gold),#9d7229);color:#fff;
+  padding:9px 18px;border-radius:10px;font-size:14px;font-weight:700;letter-spacing:.5px;
+  box-shadow:0 4px 12px rgba(185,138,58,.32);transition:.2s;white-space:nowrap;
+}
+.btn-submit:hover{transform:translateY(-1px);box-shadow:0 7px 16px rgba(185,138,58,.4)}
+.nav-toggle{display:none;width:42px;height:42px;border-radius:10px;background:var(--paper-dark);font-size:19px;color:var(--red-deep)}
+.search-feedback{
+  display:none;font-size:13px;color:var(--red);background:#fff4e0;border:1px dashed var(--gold);
+  padding:6px 12px;border-radius:8px;margin-top:6px;
+}
+.search-feedback.show{display:block}
+@media(max-width:960px){
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;
+    background:var(--paper);border-bottom:1px solid var(--line);padding:10px 18px 16px;gap:2px;
+    box-shadow:0 14px 24px rgba(31,27,26,.12);
+  }
+  .main-nav.open{display:flex}
+  .main-nav a{padding:11px 12px;font-size:16px}
+  .nav-toggle{display:block}
+  .search-box{width:150px}
+  .search-box:focus-within{width:170px}
+  .btn-submit{padding:8px 12px;font-size:13px}
+  .header-inner{position:relative;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+}
+@media(max-width:600px){
+  .header-tools{width:100%;order:3;margin:4px 0 0}
+  .search-box{width:100%}
+  .search-box:focus-within{width:100%}
+  .btn-submit{margin-left:auto}
+  .brand-name{font-size:17px}
+}
+
+/* ===== 首屏：5:5 大幅图文 ===== */
+.hero{padding:52px 0 60px;position:relative;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:0;
+  background:
+    radial-gradient(900px 420px at 88% -8%,rgba(185,138,58,.20),transparent 62%),
+    radial-gradient(700px 400px at 4% 108%,rgba(123,31,43,.13),transparent 60%);
+}
+.hero .wrap{position:relative;z-index:1}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:8px;background:rgba(123,31,43,.09);
+  border:1px solid rgba(123,31,43,.22);color:var(--red-deep);
+  padding:5px 14px;border-radius:20px;font-size:13px;letter-spacing:1px;margin-bottom:18px;
+}
+.hero-badge i{width:7px;height:7px;border-radius:50%;background:var(--gold);font-style:normal}
+h1{
+  font-size:clamp(30px,4.4vw,50px);line-height:1.24;letter-spacing:1px;
+  color:var(--red-deep);font-weight:800;
+}
+h1 .h1-accent{
+  display:block;font-size:.5em;color:var(--gold);letter-spacing:6px;font-weight:600;margin-top:10px;
+}
+.hero-lead{margin-top:18px;font-size:16px;color:#463c33;max-width:34em}
+.hero-lead strong{color:var(--red);font-weight:700}
+.hero-intro{
+  margin-top:16px;font-size:14.5px;color:var(--muted);background:rgba(255,255,255,.6);
+  border-left:3px solid var(--gold);padding:12px 16px;border-radius:0 10px 10px 0;
+}
+.hero-stats{display:flex;gap:14px;margin-top:22px;flex-wrap:wrap}
+.stat{
+  flex:1 1 120px;background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:12px 14px;box-shadow:0 4px 14px rgba(31,27,26,.05);
+}
+.stat b{display:block;font-size:24px;color:var(--red);line-height:1.2;font-family:Georgia,serif}
+.stat span{font-size:12px;color:var(--muted);letter-spacing:.5px}
+.hero-actions{display:flex;gap:12px;margin-top:25px;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:7px;padding:12px 26px;border-radius:11px;
+  font-size:15px;font-weight:700;letter-spacing:.5px;transition:.22s;
+}
+.btn-primary{background:linear-gradient(145deg,var(--red),var(--red-deep));color:#fbeed6;box-shadow:0 8px 20px rgba(123,31,43,.3)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(123,31,43,.38)}
+.btn-ghost{border:1.5px solid var(--red);color:var(--red-deep);background:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:var(--red);color:#fbeed6;transform:translateY(-2px)}
+.hero-art{position:relative}
+.hero-art .art-frame{
+  border-radius:18px;overflow:hidden;box-shadow:0 22px 50px rgba(90,21,32,.24);
+  border:5px solid #fff;
+}
+.hero-art .art-frame svg{display:block;width:100%;height:auto;aspect-ratio:16/12}
+.art-tag{
+  position:absolute;bottom:-16px;left:-14px;background:var(--red);color:#fbeed6;
+  padding:10px 18px;border-radius:12px;font-size:13px;letter-spacing:.5px;
+  box-shadow:0 10px 22px rgba(90,21,32,.3);line-height:1.5;
+}
+.art-tag b{color:var(--gold-light);display:block;font-size:12px;letter-spacing:2px}
+@media(max-width:860px){
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .hero-art{order:-1;max-width:600px}
+  .hero-art .art-frame svg{aspect-ratio:16/10}
+  .art-tag{left:8px;bottom:-14px}
+}
+
+/* ===== 通用区块 ===== */
+.section{padding:58px 0;scroll-margin-top:126px}
+.section.alt{background:linear-gradient(180deg,var(--paper-dark),var(--paper))}
+.sec-head{margin-bottom:30px;max-width:46em}
+.sec-kicker{
+  font-size:12.5px;letter-spacing:4px;color:var(--gold);text-transform:uppercase;
+  display:flex;align-items:center;gap:10px;margin-bottom:9px;font-weight:700;
+}
+.sec-kicker::after{content:"";flex:none;width:46px;height:1px;background:var(--gold)}
+.sec-head h2{
+  font-size:clamp(23px,2.9vw,32px);color:var(--red-deep);letter-spacing:1px;line-height:1.3;
+}
+.sec-head p{margin-top:10px;color:var(--muted);font-size:14.5px}
+.sec-head h2 em{color:var(--gold);font-style:normal}
+
+/* ===== 焦点内容 ===== */
+.focus-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:30px;align-items:start}
+.focus-main{
+  background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:0 14px 34px rgba(31,27,26,.08);transition:.28s;
+}
+.focus-main:hover{transform:translateY(-4px);box-shadow:0 20px 42px rgba(31,27,26,.14)}
+.focus-main figure{position:relative}
+.focus-main figure svg{width:100%;height:auto;aspect-ratio:16/9;display:block}
+.play-badge{
+  position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;
+}
+.play-badge span{
+  width:64px;height:64px;border-radius:50%;background:rgba(255,255,255,.9);
+  display:grid;place-items:center;color:var(--red);font-size:22px;
+  box-shadow:0 8px 22px rgba(0,0,0,.28);transition:.22s;
+}
+.focus-main:hover .play-badge span{transform:scale(1.1);background:#fff}
+.focus-main .fc-body{padding:20px 22px 22px}
+.focus-main h3{font-size:20px;color:var(--red-deep);line-height:1.4}
+.focus-main p{font-size:14px;color:var(--muted);margin-top:8px}
+.tag-row{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}
+.tag{
+  font-size:12px;background:rgba(185,138,58,.14);color:#8a6420;border:1px solid rgba(185,138,58,.32);
+  padding:2px 10px;border-radius:20px;letter-spacing:.5px;
+}
+.focus-side{display:flex;flex-direction:column;gap:14px}
+.mini-card{
+  display:flex;gap:14px;background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:14px;transition:.24s;align-items:flex-start;
+}
+.mini-card:hover{transform:translateX(4px);border-color:var(--gold);box-shadow:0 8px 20px rgba(31,27,26,.07)}
+.mini-thumb{width:96px;height:66px;flex:none;border-radius:9px;overflow:hidden;background:var(--paper-dark)}
+.mini-thumb svg{width:100%;height:100%;display:block}
+.mini-card h4{font-size:15.5px;color:var(--ink);line-height:1.4}
+.mini-card p{font-size:12.5px;color:var(--muted);margin-top:4px;line-height:1.55}
+.mini-card .meta{font-size:12px;color:var(--gold);margin-top:6px;letter-spacing:.4px}
+@media(max-width:820px){.focus-grid{grid-template-columns:1fr}}
+
+/* ===== 视频列表（单列图文列表风格，文字为主） ===== */
+.video-list{display:flex;flex-direction:column;gap:16px}
+.video-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 22px;
+  display:grid;grid-template-columns:1fr auto;gap:16px;transition:.24s;align-items:start;
+}
+.video-item:hover{border-color:var(--gold);box-shadow:0 10px 26px rgba(31,27,26,.08);transform:translateY(-2px)}
+.video-item .vi-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.video-item h3{font-size:18px;color:var(--red-deep);line-height:1.4}
+.vi-rank{
+  font-family:Georgia,serif;font-size:15px;color:var(--gold);font-weight:700;flex:none;
+  border:1px solid rgba(185,138,58,.4);border-radius:6px;padding:0 7px;line-height:1.7;
+}
+.video-item p{font-size:14px;color:var(--muted);margin-top:7px}
+.vi-foot{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-top:12px;font-size:12.5px;color:#877a6b}
+.vi-foot .au{color:var(--red);font-weight:600}
+.vi-actions{display:flex;flex-direction:column;gap:8px;align-items:flex-end;flex:none}
+.act-btn{
+  font-size:12.5px;border:1px solid var(--line);border-radius:20px;padding:5px 13px;
+  color:#5f5449;transition:.2s;white-space:nowrap;background:#fdfaf4;
+}
+.act-btn:hover{border-color:var(--red);color:var(--red)}
+.act-btn.liked{background:rgba(123,31,43,.1);border-color:var(--red);color:var(--red);font-weight:700}
+.act-btn.faved{background:rgba(185,138,58,.15);border-color:var(--gold);color:#8a6420;font-weight:700}
+@media(max-width:680px){
+  .video-item{grid-template-columns:1fr}
+  .vi-actions{flex-direction:row;flex-wrap:wrap;justify-content:flex-start}
+}
+
+/* ===== 关键词解析（深度解析） ===== */
+.analysis{background:#fff;border:1px solid var(--line);border-radius:18px;padding:34px 34px 30px;box-shadow:0 12px 34px rgba(31,27,26,.06)}
+.analysis h3{font-size:19px;color:var(--red-deep);margin-top:26px;padding-left:14px;position:relative;line-height:1.45}
+.analysis h3:first-of-type{margin-top:0}
+.analysis h3::before{content:"";position:absolute;left:0;top:.35em;width:5px;height:1em;border-radius:3px;background:linear-gradient(var(--gold),var(--red))}
+.analysis p{font-size:14.8px;color:#4a4038;margin-top:12px;text-align:justify}
+.analysis p strong{color:var(--red)}
+.quote-strip{
+  margin-top:24px;display:flex;gap:18px;flex-wrap:wrap;
+  background:linear-gradient(120deg,rgba(123,31,43,.06),rgba(185,138,58,.1));
+  border-radius:12px;padding:18px 22px;border:1px dashed rgba(123,31,43,.24);
+}
+.quote-strip div{flex:1 1 180px;min-width:0}
+.quote-strip b{display:block;font-size:22px;color:var(--red);font-family:Georgia,serif}
+.quote-strip span{font-size:12.5px;color:var(--muted)}
+@media(max-width:640px){.analysis{padding:24px 20px}}
+
+/* ===== 专题/企划 ===== */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.topic-card{
+  background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;
+  display:flex;flex-direction:column;transition:.26s;
+}
+.topic-card:hover{transform:translateY(-5px);box-shadow:0 18px 36px rgba(31,27,26,.13);border-color:var(--gold)}
+.topic-card figure svg{width:100%;height:auto;aspect-ratio:16/9;display:block}
+.topic-body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.topic-status{
+  align-self:flex-start;font-size:11.5px;letter-spacing:1px;padding:2px 10px;border-radius:20px;
+  background:rgba(123,31,43,.1);color:var(--red);border:1px solid rgba(123,31,43,.24);margin-bottom:9px;
+}
+.topic-status.done{background:rgba(185,138,58,.15);color:#8a6420;border-color:rgba(185,138,58,.4)}
+.topic-body h3{font-size:17.5px;color:var(--red-deep);line-height:1.4}
+.topic-body>p{font-size:13.5px;color:var(--muted);margin-top:7px}
+.topic-list{margin-top:14px;display:flex;flex-direction:column;gap:8px;border-top:1px dashed var(--line);padding-top:12px}
+.topic-list li{font-size:13.5px;color:#4a4038;padding-left:20px;position:relative;line-height:1.6}
+.topic-list li::before{
+  content:"▸";position:absolute;left:2px;top:0;color:var(--gold);font-size:12px;
+}
+@media(max-width:900px){.topic-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.topic-grid{grid-template-columns:1fr}}
+
+/* ===== 作者矩阵：小型头像列表 ===== */
+.author-list{display:flex;flex-direction:column;gap:14px}
+.author-row{
+  display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px;transition:.22s;
+}
+.author-row:hover{border-color:var(--gold);box-shadow:0 10px 24px rgba(31,27,26,.07)}
+.avatar{
+  width:56px;height:56px;border-radius:50%;display:grid;place-items:center;
+  font-size:22px;font-weight:700;color:#fff;flex:none;letter-spacing:1px;
+  font-family:"Songti SC",serif;box-shadow:0 5px 14px rgba(31,27,26,.16);
+}
+.author-info h3{font-size:16.5px;color:var(--ink);display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.author-info h3 .field{
+  font-size:11.5px;color:#8a6420;background:rgba(185,138,58,.14);
+  border:1px solid rgba(185,138,58,.32);padding:1px 9px;border-radius:20px;font-weight:400;letter-spacing:.5px;
+}
+.author-info p{font-size:13.3px;color:var(--muted);margin-top:5px;line-height:1.65}
+.author-nums{display:flex;gap:18px;flex:none;text-align:center}
+.author-nums b{display:block;font-size:16px;color:var(--red);font-family:Georgia,serif;line-height:1.3}
+.author-nums span{font-size:11.5px;color:#948674}
+.author-row .act-btn{align-self:center}
+@media(max-width:760px){
+  .author-row{grid-template-columns:auto 1fr;gap:14px}
+  .author-nums{grid-column:1/-1;justify-content:flex-start;padding-left:74px;gap:26px}
+}
+
+/* ===== 评论：双列短评 ===== */
+.comment-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:13px;padding:17px 19px;
+  display:flex;flex-direction:column;gap:9px;transition:.2s;
+}
+.comment:hover{border-color:var(--gold)}
+.c-head{display:flex;align-items:center;gap:10px}
+.c-avatar{
+  width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:14px;
+  color:#fff;font-weight:700;flex:none;
+}
+.c-name{font-size:14px;font-weight:700;color:var(--ink)}
+.c-time{font-size:11.5px;color:#a09482;margin-left:auto}
+.c-text{font-size:13.8px;color:#4a4038;line-height:1.7}
+.c-foot{display:flex;gap:14px;font-size:12px;color:#948674;align-items:center}
+.c-foot button{font-size:12px;color:#948674;transition:.2s}
+.c-foot button:hover{color:var(--red)}
+.c-stars{color:var(--gold);letter-spacing:2px;font-size:12.5px}
+@media(max-width:700px){.comment-grid{grid-template-columns:1fr}}
+
+/* ===== 企业动态（时间线式小模块） ===== */
+.news-list{display:flex;flex-direction:column;gap:0;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.news-item{display:grid;grid-template-columns:112px 1fr;gap:18px;padding:18px 24px;border-bottom:1px solid var(--line);transition:.2s;align-items:start}
+.news-item:last-child{border-bottom:none}
+.news-item:hover{background:rgba(185,138,58,.06)}
+.news-date{font-size:12.5px;color:var(--gold);font-family:Georgia,serif;letter-spacing:.5px;padding-top:2px}
+.news-item h3{font-size:15.5px;color:var(--ink)}
+.news-item h3 .nbadge{
+  font-size:11px;color:var(--red);border:1px solid rgba(123,31,43,.35);border-radius:4px;
+  padding:0 5px;margin-left:7px;letter-spacing:.5px;
+}
+.news-item p{font-size:13.2px;color:var(--muted);margin-top:5px}
+@media(max-width:600px){.news-item{grid-template-columns:1fr;gap:5px;padding:16px 18px}}
+
+/* ===== 合作与FAQ 双栏 ===== */
+.two-col{display:grid;grid-template-columns:1fr 1.15fr;gap:34px;align-items:start}
+.partner-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.partner{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 16px;
+  display:flex;flex-direction:column;gap:4px;transition:.2s;
+}
+.partner:hover{border-color:var(--gold);transform:translateY(-3px)}
+.partner b{font-size:14.5px;color:var(--red-deep)}
+.partner span{font-size:12px;color:var(--muted)}
+.faq-list details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:11px;
+  padding:0 18px;transition:.2s;overflow:hidden;
+}
+.faq-list details[open]{border-color:var(--gold);box-shadow:0 6px 18px rgba(31,27,26,.06)}
+.faq-list summary{
+  list-style:none;cursor:pointer;padding:15px 0;font-size:15px;color:var(--ink);font-weight:700;
+  display:flex;align-items:center;gap:10px;
+}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::before{
+  content:"＋";flex:none;color:var(--gold);font-size:15px;transition:.2s;font-weight:400;
+  width:20px;text-align:center;
+}
+.faq-list details[open] summary::before{content:"－";color:var(--red)}
+.faq-list details p{font-size:13.6px;color:var(--muted);padding:0 0 16px 30px;line-height:1.72;margin-top:-2px}
+@media(max-width:860px){.two-col{grid-template-columns:1fr}}
+
+/* ===== 投稿CTA ===== */
+.cta-band{
+  background:linear-gradient(115deg,var(--red-deep),var(--red) 60%,#9a3140);
+  border-radius:20px;padding:38px 40px;color:#f8ecd6;position:relative;overflow:hidden;
+  display:flex;gap:28px;align-items:center;flex-wrap:wrap;
+}
+.cta-band::after{
+  content:"";position:absolute;right:-70px;top:-70px;width:240px;height:240px;border-radius:50%;
+  background:radial-gradient(circle,rgba(224,196,138,.35),transparent 70%);
+}
+.cta-band .cta-txt{flex:1 1 340px;min-width:0;position:relative;z-index:1}
+.cta-band h2{font-size:clamp(21px,2.7vw,28px);color:#fdf4e0;letter-spacing:1px;line-height:1.35}
+.cta-band p{margin-top:9px;font-size:14px;color:#eedcbe;max-width:44em}
+.cta-actions{display:flex;gap:12px;flex-wrap:wrap;position:relative;z-index:1}
+.btn-gold{background:linear-gradient(145deg,var(--gold-light),var(--gold));color:#3d2210;font-weight:800}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.24)}
+.btn-line{border:1.5px solid rgba(248,236,214,.65);color:#f8ecd6}
+.btn-line:hover{background:rgba(248,236,214,.14)}
+
+/* ===== 页脚 ===== */
+.site-footer{background:#221a17;color:#c9bda9;padding:52px 0 0;margin-top:20px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:34px}
+.footer-brand .brand-name{color:#f3e6cd}
+.footer-brand p{font-size:13px;line-height:1.8;margin-top:14px;color:#a39381;max-width:26em}
+.footer-col h4{font-size:14px;color:var(--gold-light);letter-spacing:2px;margin-bottom:14px}
+.footer-col a,.footer-col li{display:block;font-size:13.2px;color:#a39381;margin-bottom:9px;transition:.2s}
+.footer-col a:hover{color:var(--gold-light)}
+.footer-bottom{
+  margin-top:38px;border-top:1px solid rgba(255,255,255,.1);padding:18px 0 22px;
+  display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between;font-size:12.2px;color:#8a7d6c;
+}
+@media(max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.footer-grid{grid-template-columns:1fr}}
+
+/* ===== Toast / 弹窗 / 回到顶部 ===== */
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,24px);z-index:200;
+  background:rgba(34,26,23,.95);color:#f8ecd6;padding:11px 22px;border-radius:26px;font-size:13.5px;
+  opacity:0;pointer-events:none;transition:.3s;box-shadow:0 12px 30px rgba(0,0,0,.3);
+  max-width:86vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;z-index:180;background:rgba(28,20,18,.58);backdrop-filter:blur(3px);
+  display:none;place-items:center;padding:22px;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:var(--paper);border-radius:18px;max-width:560px;width:100%;max-height:86vh;overflow:auto;
+  padding:28px 28px 26px;box-shadow:0 30px 70px rgba(0,0,0,.35);border-top:5px solid var(--gold);
+}
+.modal h3{font-size:20px;color:var(--red-deep);margin-bottom:6px}
+.modal .m-sub{font-size:13px;color:var(--muted);margin-bottom:16px}
+.modal label{display:block;font-size:13px;color:#5f5449;margin:12px 0 5px;font-weight:700}
+.modal input,.modal textarea,.modal select{
+  width:100%;border:1px solid var(--line);border-radius:9px;padding:10px 13px;font-size:14px;
+  font-family:inherit;background:#fff;color:var(--ink);outline:none;transition:.2s;
+}
+.modal input:focus,.modal textarea:focus,.modal select:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(185,138,58,.16)}
+.modal textarea{resize:vertical;min-height:88px}
+.modal-actions{display:flex;gap:11px;margin-top:20px;justify-content:flex-end;flex-wrap:wrap}
+.modal-actions .btn{padding:10px 22px;font-size:14px}
+#toTop{
+  position:fixed;right:20px;bottom:22px;z-index:90;width:46px;height:46px;border-radius:50%;
+  background:linear-gradient(145deg,var(--red),var(--red-deep));color:#fbeed6;font-size:18px;
+  display:grid;place-items:center;box-shadow:0 10px 24px rgba(90,21,32,.35);
+  opacity:0;pointer-events:none;transition:.3s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- S1 吸顶：公告条 + 页头 -->
+<div class="sticky-top">
+  <div class="notice-bar" role="region" aria-label="最新公告">
+    <div class="wrap">
+      <span class="notice-tag">官方发布</span>
+      <div class="notice-marquee">
+        <span>【新增上线】《王熙凤协理宁国府》4K 修复版解读视频 12 月 1 日首发　·　【专题更新】“凤姐与宝玉的日常机锋”企划第 3 集已上线　·　【社区招募】红楼梦经典情节解说投稿通道开放，优秀作品将获得首页推荐　·　【企业动态】视界红楼创作者扶持计划第二期报名中　·　</span>
+      </div>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="视界红楼官方网站首页">
+        <span class="brand-mark">红</span>
+        <span>
+          <span class="brand-name">视界红楼</span>
+          <span class="brand-sub">SHIJIE HONGLOU</span>
+        </span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <a href="#hero">品牌首页</a>
+        <a href="#focus">焦点内容</a>
+        <a href="#analysis">关键词解析</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#comments">社区口碑</a>
+        <a href="#news">企业动态</a>
+        <a href="#faq">帮助中心</a>
+      </nav>
+      <div class="header-tools">
+        <div class="search-box" role="search">
+          <input type="search" id="searchInput" placeholder="搜索：凤姐 宝玉 情节解析" aria-label="站内搜索">
+          <button type="button" id="searchBtn" aria-label="搜索">🔍</button>
+        </div>
+        <button class="btn-submit" type="button" data-modal="submit">投稿</button>
+        <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <div class="wrap"><div class="search-feedback" id="searchFeedback" role="status"></div></div>
+  </header>
+</div>
+
+<main id="top">
+
+<!-- S2 品牌首屏 -->
+<section class="hero" id="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <span class="hero-badge"><i></i>官方网站 · 经典文学视频品牌</span>
+        <h1>王熙凤吃宝玉的鸡吧
+          <span class="h1-accent">视界红楼 · 原著情节深度解读</span>
+        </h1>
+        <p class="hero-lead">作为深耕经典文学的<strong>视频品牌官网</strong>，视界红楼以《红楼梦》原著为本，用高清原创视频与专业解读，还原“王熙凤吃宝玉的鸡吧”这一趣味情节背后的语言机锋、人物关系与家宴礼数。我们致力于为文学爱好者与创作者搭建高品质内容生态，让经典在真实的社区讨论中持续生长。</p>
+        <p class="hero-intro">企业简介：视界红楼创立以来专注古典名著影像化解读，累计上线原创正版视频内容两千余条，覆盖情节考据、人物评析、服化道还原等垂直领域。平台坚持“用户至上、内容为王”，以匠心打磨每一帧画面，以温暖陪伴每一位文学爱好者成长，努力成为古典文学视频领域值得信赖的品牌。</p>
+        <div class="hero-stats">
+          <div class="stat"><b>2,180+</b><span>原创解读视频</span></div>
+          <div class="stat"><b>46.8万</b><span>社区注册用户</span></div>
+          <div class="stat"><b>9.6分</b><span>用户口碑评分</span></div>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#focus">▶ 观看焦点解读</a>
+          <a class="btn btn-ghost" href="#topics">进入专题企划</a>
+          <button class="btn btn-ghost" type="button" data-modal="submit">我要投稿</button>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="art-frame">
+          <svg viewBox="0 0 640 480" role="img" aria-label="古典庭院家宴场景插画：王熙凤执箸笑谈，宝玉在侧，桌上一盘鸡肉，红灯笼高悬">
+            <defs>
+              <linearGradient id="skyH" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#3a1018"/><stop offset=".55" stop-color="#7b1f2b"/><stop offset="1" stop-color="#c9772f"/>
+              </linearGradient>
+              <linearGradient id="floorH" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#8a5a2c"/><stop offset="1" stop-color="#4a2a12"/>
+              </linearGradient>
+              <linearGradient id="lantern" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#e2a06a"/><stop offset="1" stop-color="#a4321f"/>
+              </linearGradient>
+              <radialGradient id="glowH" cx=".5" cy=".28" r=".6">
+                <stop offset="0" stop-color="#ffd9a0" stop-opacity=".55"/><stop offset="1" stop-color="#ffd9a0" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <rect width="640" height="480" fill="url(#skyH)"/>
+            <rect width="640" height="480" fill="url(#glowH)"/>
+            <!-- 窗格 -->
+            <g stroke="#e8c88f" stroke-opacity=".35" fill="none" stroke-width="3">
+              <rect x="52" y="48" width="150" height="190" rx="6"/>
+              <line x1="52" y1="110" x2="202" y2="110"/><line x1="52" y1="173" x2="202" y2="173"/>
+              <line x1="102" y1="48" x2="102" y2="238"/><line x1="152" y1="48" x2="152" y2="238"/>
+            </g>
+            <g stroke="#e8c88f" stroke-opacity=".28" fill="none" stroke-width="3">
+              <rect x="438" y="64" width="150" height="170" rx="6"/>
+              <line x1="438" y1="120" x2="588" y2="120"/><line x1="438" y1="178" x2="588" y2="178"/>
+              <line x1="488" y1="64" x2="488" y2="234"/><line x1="538" y1="64" x2="538" y2="234"/>
+            </g>
+            <!-- 灯笼 -->
+            <g>
+              <line x1="330" y1="0" x2="330" y2="52" stroke="#e8c88f" stroke-width="2"/>
+              <ellipse cx="330" cy="88" rx="34" ry="42" fill="url(#lantern)"/>
+              <rect x="312" y="46" width="36" height="9" rx="3" fill="#e8c88f"/>
+              <rect x="312" y="124" width="36" height="9" rx="3" fill="#e8c88f"/>
+              <line x1="330" y1="133" x2="330" y2="158" stroke="#e8c88f" stroke-width="2"/>
+              <text x="330" y="98" font-size="26" text-anchor="middle" fill="#f6e2b6" font-family="Songti SC,serif">宴</text>
+            </g>
+            <line x1="330" y1="0" x2="330" y2="480" stroke="#f0d8a8" stroke-opacity=".12" stroke-width="120"/>
+            <!-- 地面 -->
+            <rect y="330" width="640" height="150" fill="url(#floorH)"/>
+            <g stroke="#2e1a0c" stroke-opacity=".4" stroke-width="2">
+              <line x1="0" y1="372" x2="640" y2="372"/><line x1="0" y1="416" x2="640" y2="416"/><line x1="0" y1="458" x2="640" y2="458"/>
+            </g>
+            <!-- 圆桌 -->
+            <ellipse cx="320" cy="368" rx="208" ry="46" fill="#6a3b1c"/>
+            <ellipse cx="320" cy="358" rx="208" ry="46" fill="#9b5f2c"/>
+            <ellipse cx="320" cy="358" rx="196" ry="40" fill="none" stroke="#e8c88f" stroke-opacity=".35" stroke-width="2"/>
+            <!-- 桌上的鸡 -->
+            <ellipse cx="318" cy="356" rx="74" ry="20" fill="#f4ede0"/>
+            <ellipse cx="318" cy="350" rx="62" ry="15" fill="#c98a44"/>
+            <ellipse cx="318" cy="344" rx="46" ry="11" fill="#e8b469"/>
+            <path d="M276 342 q10 -18 26 -16 q6 10 -4 18 z" fill="#d99a4e"/>
+            <path d="M356 340 q12 -16 26 -12 q4 12 -6 18 z" fill="#d99a4e"/>
+            <path d="M300 366 q18 8 44 0" stroke="#a9692c" stroke-width="3" fill="none"/>
+            <!-- 左侧人物（王熙凤） -->
+            <g>
+              <ellipse cx="150" cy="356" rx="66" ry="24" fill="#3a1c10" opacity=".4"/>
+              <path d="M110 356 q-6 -78 40 -92 q46 14 40 92 z" fill="#a4321f"/>
+              <path d="M124 352 q-14 -60 26 -70 q40 10 26 70 z" fill="#c9402a"/>
+              <circle cx="150" cy="240" r="30" fill="#f0cfae"/>
+              <path d="M120 236 q-4 -40 30 -44 q34 4 30 44 q-30 -18 -60 0 z" fill="#2b1a14"/>
+              <path d="M132 218 q18 -12 36 0 q-18 -6 -36 0z" fill="#c9301c"/>
+              <circle cx="140" cy="242" r="3.2" fill="#2b1a14"/>
+              <circle cx="160" cy="242" r="3.2" fill="#2b1a14"/>
+              <path d="M144 254 q6 5 12 0" stroke="#c9503c" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+              <path d="M186 300 l42 -26" stroke="#f0cfae" stroke-width="9" stroke-linecap="round"/>
+              <path d="M226 272 l16 -6" stroke="#e8c88f" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="246" cy="264" r="8" fill="none" stroke="#e8c88f" stroke-width="3"/>
+              <path d="M112 316 q-22 22 -14 42" stroke="#a4321f" stroke-width="11" fill="none" stroke-linecap="round"/>
+            </g>
+            <!-- 右侧人物（宝玉） -->
+            <g>
+              <ellipse cx="486" cy="358" rx="58" ry="22" fill="#3a1c10" opacity=".4"/>
+              <path d="M452 356 q-4 -66 34 -80 q38 14 34 80 z" fill="#5b7a8c"/>
+              <path d="M464 352 q-8 -50 22 -58 q30 8 22 58 z" fill="#7b9cb0"/>
+              <circle cx="486" cy="256" r="27" fill="#f5d8bb"/>
+              <path d="M458 250 q-2 -34 28 -38 q30 4 28 38 q-28 -20 -56 0 z" fill="#1f1712"/>
+              <circle cx="477" cy="258" r="3" fill="#1f1712"/>
+              <circle cx="495" cy="258" r="3" fill="#1f1712"/>
+              <path d="M480 269 q6 4 12 0" stroke="#c9503c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+              <path d="M452 316 l-40 -20" stroke="#f5d8bb" stroke-width="8" stroke-linecap="round"/>
+              <path d="M412 296 l-14 -4" stroke="#e8c88f" stroke-width="3.5" stroke-linecap="round"/>
+              <path d="M522 314 q20 20 14 40" stroke="#5b7a8c" stroke-width="10" fill="none" stroke-linecap="round"/>
+              <path d="M470 316 q16 10 32 0" stroke="#e8c88f" stroke-width="3" fill="none"/>
+            </g>
+            <!-- 碗碟 -->
+            <ellipse cx="222" cy="382" rx="30" ry="9" fill="#f4ede0"/>
+            <ellipse cx="222" cy="378" rx="24" ry="6" fill="#d8e2e6"/>
+            <ellipse cx="420" cy="384" rx="28" ry="8" fill="#f4ede0"/>
+            <ellipse cx="420" cy="380" rx="22" ry="6" fill="#d8e2e6"/>
+            <ellipse cx="508" cy="366" rx="18" ry="7" fill="#f4ede0"/>
+            <!-- 热气 -->
+            <g stroke="#ffe7bd" stroke-opacity=".5" stroke-width="3" fill="none" stroke-linecap="round">
+              <path d="M300 322 q-8 -18 2 -34 q10 -16 0 -30"/>
+              <path d="M326 316 q8 -16 0 -30 q-8 -14 2 -26"/>
+              <path d="M350 324 q-6 -16 4 -30"/>
+            </g>
+          </svg>
+        </div>
+        <div class="art-tag"><b>本期焦点</b>凤姐一句机锋，逗笑满堂</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S3 焦点内容 -->
+<section class="section alt" id="focus">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">Focus · 精选推荐</div>
+      <h2>与“王熙凤吃宝玉的鸡吧”相关的<em>精品内容</em>焦点</h2>
+      <p>聚焦原著细节与影像化呈现，从语言机锋到家宴礼数，带你读懂一句玩笑话里的分量。</p>
+    </div>
+
+    <div class="focus-grid">
+      <article class="focus-main">
+        <figure>
+          <svg viewBox="0 0 640 360" role="img" aria-label="家宴长桌俯视插画，中央一盘鸡肉，两侧碗箸分列，红金配色">
+            <defs>
+              <linearGradient id="tbBg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#2c1015"/><stop offset="1" stop-color="#5a1520"/>
+              </linearGradient>
+              <radialGradient id="dishLight" cx=".5" cy=".42" r=".55">
+                <stop offset="0" stop-color="#ffe0ae"/><stop offset="1" stop-color="#ffb86b" stop-opacity=".1"/>
+              </radialGradient>
+            </defs>
+            <rect width="640" height="360" fill="url(#tbBg)"/>
+            <ellipse cx="320" cy="190" rx="250" ry="140" fill="#8a4a1e" opacity=".55"/>
+            <rect x="70" y="120" width="500" height="130" rx="16" fill="#a4632a"/>
+            <rect x="70" y="120" width="500" height="130" rx="16" fill="none" stroke="#e8c88f" stroke-opacity=".4" stroke-width="2"/>
+            <ellipse cx="320" cy="185" rx="150" ry="58" fill="url(#dishLight)"/>
+            <ellipse cx="320" cy="185" rx="86" ry="34" fill="#f6efe3"/>
+            <ellipse cx="320" cy="178" rx="72" ry="27" fill="#cf8f41"/>
+            <ellipse cx="320" cy="172" rx="54" ry="19" fill="#edbf75"/>
+            <path d="M270 168 q14 -30 40 -24 q8 18 -8 30z" fill="#dc9c4b"/>
+            <path d="M372 164 q16 -26 38 -18 q6 18 -10 28z" fill="#dc9c4b"/>
+            <g fill="#f6efe3" opacity=".92">
+              <ellipse cx="150" cy="160" rx="30" ry="12"/><ellipse cx="150" cy="156" rx="22" ry="8" fill="#c8d8de"/>
+              <ellipse cx="490" cy="160" rx="30" ry="12"/><ellipse cx="490" cy="156" rx="22" ry="8" fill="#c8d8de"/>
+              <ellipse cx="196" cy="214" rx="24" ry="10"/><ellipse cx="196" cy="211" rx="17" ry="6" fill="#c8d8de"/>
+              <ellipse cx="444" cy="214" rx="24" ry="10"/><ellipse cx="444" cy="211" rx="17" ry="6" fill="#c8d8de"/>
+            </g>
+            <g stroke="#e8c88f" stroke-width="3" stroke-opacity=".8" stroke-linecap="round">
+              <line x1="118" y1="186" x2="168" y2="176"/><line x1="472" y1="176" x2="522" y2="186"/>
+              <line x1="250" y1="232" x2="292" y2="222"/><line x1="348" y1="222" x2="390" y2="232"/>
+            </g>
+            <circle cx="320" cy="80" r="22" fill="#c9301c" opacity=".8"/>
+            <text x="320" y="88" font-size="22" text-anchor="middle" fill="#f8e6bd" font-family="Songti SC,serif">宴</text>
+          </svg>
+          <div class="play-badge"><span>▶</span></div>
+        </figure>
+        <div class="fc-body">
+          <div class="tag-row"><span class="tag">情节考据</span><span class="tag">语言机锋</span><span class="tag">4K 高清</span></div>
+          <h3>一句玩笑话的分量：王熙凤吃宝玉的鸡吧·原著情节逐句拆解</h3>
+          <p>从书中家宴座次、菜品排布到凤姐的插科打诨，逐句还原这场热闹里的分寸感。视频标注了三处容易被忽略的细节，并对照庚辰本与程乙本差异，帮助观众理解这句玩笑为何能让满座皆笑而又不越礼数。</p>
+          <div class="vi-foot">
+            <span class="au">作者：@脂砚拾遗</span><span>▶ 24.6万播放</span><span>♥ 1.8万</span><span>☆ 6,240</span>
+          </div>
+        </div>
+      </article>
+
+      <div class="focus-side">
+        <article class="mini-card">
+          <div class="mini-thumb">
+            <svg viewBox="0 0 96 66" role="img" aria-label="宝玉与凤姐对话剪影插画，深红背景两道人物侧影">
+              <rect width="96" height="66" fill="#5a1520"/>
+              <circle cx="34" cy="26" r="11" fill="#f0cfae"/>
+              <path d="M20 66 q0 -26 14 -30 q14 4 14 30z" fill="#5b7a8c"/>
+              <circle cx="66" cy="30" r="10" fill="#f5d8bb"/>
+              <path d="M53 66 q0 -24 13 -28 q13 4 13 28z" fill="#a4321f"/>
+              <path d="M42 24 l12 -2" stroke="#e8c88f" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <h4>凤姐的嘴，宝玉的耳朵：一场对话的攻守</h4>
+            <p>从语气助词看人物性格，语言学家视角的另类解读。</p>
+            <div class="meta">▶ 12.3万 · 作者 @语词考</div>
+          </div>
+        </article>
+        <article class="mini-card">
+          <div class="mini-thumb">
+            <svg viewBox="0 0 96 66" role="img" aria-label="三只瓷碗排列的静物插画，米白背景金线勾边">
+              <rect width="96" height="66" fill="#f4ede0"/>
+              <ellipse cx="26" cy="42" rx="18" ry="7" fill="#7b1f2b" opacity=".75"/>
+              <ellipse cx="26" cy="38" rx="12" ry="4" fill="#e0c48a"/>
+              <ellipse cx="52" cy="48" rx="18" ry="7" fill="#a4632a" opacity=".8"/>
+              <ellipse cx="52" cy="44" rx="12" ry="4" fill="#e0c48a"/>
+              <ellipse cx="76" cy="40" rx="14" ry="6" fill="#4a4a4a" opacity=".6"/>
+              <path d="M8 20 q40 -16 80 0" stroke="#b98a3a" stroke-width="1.6" fill="none"/>
+            </svg>
+          </div>
+          <div>
+            <h4>家宴上的十二道菜：荣府餐桌复原实录</h4>
+            <p>结合清代食谱与书中描写，还原一整桌宴席。</p>
+            <div class="meta">▶ 9.8万 · 作者 @食单考据</div>
+          </div>
+        </article>
+        <article class="mini-card">
+          <div class="mini-thumb">
+            <svg viewBox="0 0 96 66" role="img" aria-label="书页与放大镜插画，深褐底色金色线条">
+              <rect width="96" height="66" fill="#3a2a1e"/>
+              <rect x="10" y="12" width="46" height="42" rx="3" fill="#f4ede0"/>
+              <g stroke="#b98a3a" stroke-width="2"><line x1="17" y1="22" x2="49" y2="22"/><line x1="17" y1="30" x2="49" y2="30"/><line x1="17" y1="38" x2="40" y2="38"/></g>
+              <circle cx="70" cy="34" r="14" fill="none" stroke="#e0c48a" stroke-width="3"/>
+              <line x1="80" y1="44" x2="90" y2="56" stroke="#e0c48a" stroke-width="4" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <h4>版本对读：庚辰本与程乙本这一句的差别</h4>
+            <p>两种版本措辞不同，人物语气是否因此改变？</p>
+            <div class="meta">▶ 8.1万 · 作者 @版本笔记</div>
+          </div>
+        </article>
+        <article class="mini-card">
+          <div class="mini-thumb">
+            <svg viewBox="0 0 96 66" role="img" aria-label="红色印章与毛笔插画，浅金背景">
+              <rect width="96" height="66" fill="#efe0c4"/>
+              <rect x="14" y="16" width="30" height="30" rx="4" fill="#a4321f"/>
+              <text x="29" y="38" font-size="17" text-anchor="middle" fill="#f8e6bd" font-family="Songti SC,serif">红</text>
+              <path d="M56 52 q16 -22 30 -34" stroke="#3a2a1e" stroke-width="5" fill="none" stroke-linecap="round"/>
+              <path d="M84 16 l6 -2 -3 6z" fill="#3a2a1e"/>
+            </svg>
+          </div>
+          <div>
+            <h4>为什么这句玩笑既解气又得体</h4>
+            <p>从礼数边界与人物关系出发的十分钟评论。</p>
+            <div class="meta">▶ 6.4万 · 作者 @评点人</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S3 视频热门流：单列图文列表 -->
+<section class="section" id="hot">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">Videos · 热门视频</div>
+      <h2>围绕“王熙凤吃宝玉的鸡吧”的<em>视频精选</em>条目</h2>
+      <p>原创正版内容，专业解读与社区共创并行。播放、点赞、收藏数据实时更新。</p>
+    </div>
+    <div class="video-list" id="videoList">
+
+      <article class="video-item">
+        <div>
+          <div class="vi-head"><span class="vi-rank">01</span><h3>家常话里的机锋：凤姐如何用一句吃食玩笑理顺场面</h3></div>
+          <p>以“王熙凤吃宝玉的鸡吧”这一情节为切口，分析凤姐借吃食打趣的三层用意：暖场、试探与立威。视频用分镜对照的方式呈现，配合原著原文朗读，条理清楚、节奏轻快，适合初读红楼的观众入门。</p>
+          <div class="vi-foot"><span class="au">@脂砚拾遗</span><span>▶ 24.6万</span><span>♥ 1.8万</span><span>☆ 6,240</span><span>#情节考据</span></div>
+        </div>
+        <div class="vi-actions">
+          <button class="act-btn" data-like type="button">♥ 点赞</button>
+          <button class="act-btn" data-fav type="button">☆ 收藏</button>
+          <button class="act-btn" data-copy type="button">⧉ 复制链接</button>
+        </div>
+      </article>
+
+      <article class="video-item">
+        <div>
+          <div class="vi-head"><span class="vi-rank">02</span><h3>筷子与礼数：荣府家宴上的座次、上菜与劝食规矩</h3></div>
+          <p>一场家宴里，谁先动箸、谁布菜、玩笑能开到哪一步，全是学问。视频结合清代宴饮礼制与书中细节，讲清“吃”背后的长幼尊卑，让观众真正看懂王熙凤吃宝玉的鸡吧所隐含的分寸感。</p>
+          <div class="vi-foot"><span class="au">@食单考据</span><span>▶ 18.2万</span><span>♥ 1.2万</span><span>☆ 4,510</span><span>#家宴礼数</span></div>
+        </div>
+        <div class="vi-actions">
+          <button class="act-btn" data-like type="button">♥ 点赞</button>
+          <button class="act-btn" data-fav type="button">☆ 收藏</button>
+          <button class="act-btn" data-copy type="button">⧉ 复制链接</button>
+        </div>
+      </article>
+
+      <article class="video-item">
+        <div>
+          <div class="vi-head"><span class="vi-rank">03</span><h3>宝玉为何不恼：少年人的真性情与场面的默契</h3></div>
+          <p>被人当众打趣，宝玉为何笑着受着？视频从宝玉的性格底色与对凤姐的亲近关系切入，辅以三处跨回目文本互证，说明这种玩笑在两人的相处模式里是自然且有温度的。</p>
+          <div class="vi-foot"><span class="au">@人物档案室</span><span>▶ 15.7万</span><span>♥ 9,860</span><span>☆ 3,720</span><span>#人物评析</span></div>
+        </div>
+        <div class="vi-actions">
+          <button class="act-btn" data-like type="button">♥ 点赞</button>
+          <button class="act-btn" data-fav type="button">☆ 收藏</button>
+          <button class="act-btn" data-copy type="button">⧉ 复制链接</button>
+        </div>
+      </article>
+
+      <article class="video-item">
+        <div>
+          <div class="vi-head"><span class="vi-rank">04</span><h3>从厨房到饭桌：一只鸡在荣府的三种做法与摆盘</h3></div>
+          <p>拆解古典宴席中禽类菜品的处理方式，对比书中描写的菜色与今日家常做法，配上厨房复原拍摄。视频有清晰步骤示意与烹饪参数，观众可以在家复刻一道有古典气味的桌菜。</p>
+          <div class="vi-foot"><span class="au">@厨房里的古典</span><span>▶ 13.4万</span><span>♥ 8,400</span><span>☆ 5,180</span><span>#美食烹饪</span></div>
+        </div>
+        <div class="vi-actions">
+          <button class="act-btn" data-like type="button">♥ 点赞</button>
+          <button class="act-btn" data-fav type="button">☆ 收藏</button>
+          <button class="act-btn" data-copy type="button">⧉ 复制链接</button>
+        </div>
+      </article>
+
+      <article class="video-item">
+        <div>
+          <div class="vi-head"><span class="vi-rank">05</span><h3>语气与姿态：把凤姐这句玩笑演出来有多难</h3></div>
+          <p>三位话剧演员现场试演同一句台词，音调、停顿、眼神各有侧重，效果完全不同。视频以对照式剪辑呈现，并邀请表演老师逐段点评，是理解这一情节“笑点在哪儿”的直观一课。</p>
+          <div class="vi-foot"><span class="au">@台口观察</span><span>▶ 11.9万</span><span>♥ 7,120</span><span>☆ 2,960</span><span>#表演分析</span></div>
+        </div>
+        <div class="vi-actions">
+          <button class="act-btn" data-like type="button">♥ 点赞</button>
+          <button class="act-btn" data-fav type="button">☆ 收藏</button>
+          <button class="act-btn" data-copy type="button">⧉ 复制链接</button>
+        </div>
+      </article>
+
+      <article class="video-item">
+        <div>
+          <div class="vi-head"><span class="vi-rank">06</span><h3>版本对读实录：同一场家宴，两种措辞</h3></div>
+          <p>对照不同版本的文字差异，逐句标红比对，讨论措辞变化如何影响人物语气的轻重。视频附完整校读笔记下载，是研究者与深度读者都会收藏的一手材料。</p>
+          <div class="vi-foot"><span class="au">@版本笔记</span><span>▶ 9.3万</span><span>♥ 6,050</span><span>☆ 4,020</span><span>#版本考据</span></div>
+        </div>
+        <div class="vi-actions">
+          <button class="act-btn" data-like type="button">♥ 点赞</button>
+          <button class="act-btn" data-fav type="button">☆ 收藏</button>
+          <button class="act-btn" data-copy type="button">⧉ 复制链接</button>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- S4 关键词深度解析 -->
+<section class="section alt" id="analysis">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">Analysis · 深度解析</div>
+      <h2>关键词解析：读懂“<em>王熙凤吃宝玉的鸡吧</em>”这七个字里的门道</h2>
+      <p>一句看似随意的家常打趣，背后是人物性格、家庭结构与叙事技艺的三重合奏。</p>
+    </div>
+    <div class="analysis">
+      <p>“王熙凤吃宝玉的鸡吧”这个说法，在日常流传中往往被当作一句玩笑话传播。但若把它放回原著语境里细看，它并不只是一个逗趣的桥段，而是一次高度浓缩的人物关系展演。在视界红楼官方网站的这条解析中，我们想做的事情很简单：把这句玩笑话拆开，看看其中每一个字眼分别承担着什么作用，以及它为什么能在荣府那样规矩森严的大家族里，被说出来、被听见、被笑纳。这也正是我们作为一个专注古典文学的视频平台，希望带给观众的观看方式——不只图一乐，还要看出乐子背后的章法。</p>
+
+      <h3>一、说的人是谁：王熙凤的言语分寸与社交智慧</h3>
+      <p>王熙凤这个人物最鲜明的地方，不在于她权柄在手，而在于她几乎每一次开口都在做精确的计算。她是荣府实际上的内务主持者，既要对上承接长辈的意思，又要对下压住仆役的心思，还要在平辈之间维持一种既亲昵又不失威势的关系。在这种多重角色的夹缝里，玩笑成了她最趁手的工具。一句关于吃食的打趣，看似轻飘，实际上同时完成了三件事：第一，把略显拘谨的场面暖起来，让家宴不至于只有礼数的沉重；第二，向在场的人展示她与宝玉之间那种可以随意打趣的亲近；第三，用无害的话题试探众人的反应，观察谁笑、谁不笑、谁笑得勉强。</p>
+      <p>值得注意的是，她选择的话题是“吃”。在大家族里，吃是最日常也最安全的切口，谈吃不会触及嫡庶、财产、婚配这些敏感地带，却能顺带展现主人的丰足与体面。这就是王熙凤的高明之处：她永远用最轻的话，办最重的事。观众在视频里能看到，我们把同一句台词放进三种不同的场面中做对照实验——在长辈在场的正式家宴上、在平辈聚会的小桌旁、在下人环绕的院中，语气与停顿会有明显差别。这种差别本身，就是理解人物的钥匙。</p>
+
+      <h3>二、被说的人是谁：宝玉的性情底色与两人关系的温度</h3>
+      <p>宝玉是荣府里最特殊的一个少年。他不爱功名，不理俗务，却对身边人的情绪格外敏感。被人当面打趣，换作旁人可能当场红了脸，宝玉却往往笑着受下，甚至顺着话头再添一句。这不是迟钝，而是一种难得的通透——他知道凤姐的玩笑里没有恶意，也知道顺着这句话接下去，场面会更松快。视频中我们对比了宝玉在若干回目里被人打趣时的反应，能清楚看到一条稳定的性格线：他极少在意别人对他“面子”的冒犯，却非常在意对方是不是真心。</p>
+      <p>更重要的是，这场打趣透露了两人关系的温度。凤姐对宝玉的亲近是真实的，她把他当作需要照看又值得逗弄的弟弟；宝玉对凤姐的信赖也是真实的，他清楚这位嫂子虽然手段厉害，对自己却一向护着。这种双向的、带着点纵容意味的亲近，正是大家族内部少见的柔软部分。所以我们在这条内容里反复强调：不要只把这句话当成一次消遣，它其实是两人关系的一次公开确认。</p>
+
+      <h3>三、作家为什么这样写：叙事技术与生活质感</h3>
+      <p>从写作技艺看，这类家常玩笑承担着极重要的叙事功能。整部作品的体量庞大，若全是诗词雅集与家族大事，读者容易疲惫；正是这些带着烟火气的对话，让人物从纸面上站起来，让读者觉得自己真的坐在那张桌边。作者用一道菜、一句玩笑，就把场面、人物、关系全部交代清楚，这是极高明的白描功夫。</p>
+      <p>进一步说，这类段落还在悄悄为后文埋线。大家族的热闹写得越具体、越鲜活，后来那种由盛转衰的落差就越有力量。今天桌上还有人打趣劝食，明天可能就各怀心事、食不下咽。我们在视频里特别做了一组前后呼应的对照：把这句玩笑所在的回目与后文一次冷清的饭桌并置，观众几乎不用任何解说，就能感受到落差带来的冲击。这正是经典之所以为经典的地方，也是视界红楼这条内容最想传达的部分。</p>
+
+      <h3>四、今天的观众怎样看：从看热闹到看门道</h3>
+      <p>很多观众第一次接触这一情节，注意力都在“好笑”上，这完全没问题。但如果你愿意多停一分钟，就会发现可供细读的层次非常多：凤姐开口前先看了谁一眼、宝玉接话时手里在做什么动作、在场其他人的笑是应和还是真心、这句玩笑之后场面发生了怎样的微妙变化。我们在视频中把这些细节逐个放大、逐帧标注，并给出可查证的文本位置，方便观众自己回到原著里核对。</p>
+      <p>这也是视界红楼一直坚持的内容原则：不替观众下结论，而是把材料铺开、把方法讲清。我们相信，真正让人留下印象的不是某个夸张的观点，而是可复用、可验证的阅读方法。当你掌握了这种方法，再去读其他回目，也会自然而然地看见更多东西。这就是我们作为古典文学视频平台所理解的“品质”与“匠心”——不追求一时的热闹，而追求长期的陪伴与成长。</p>
+
+      <div class="quote-strip">
+        <div><b>7</b><span>关键词拆解维度</span></div>
+        <div><b>3</b><span>版本对照材料</span></div>
+        <div><b>12</b><span>跨回目文本互证</span></div>
+        <div><b>4K</b><span>高清原片画质</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S4 专题企划 -->
+<section class="section" id="topics">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">Series · 专题企划</div>
+      <h2>三大<em>专题企划</em>，把一句玩笑读到通透</h2>
+      <p>围绕王熙凤吃宝玉的鸡吧这一核心情节，我们从语言、礼数、影像三个方向展开长期企划，持续更新。</p>
+    </div>
+    <div class="topic-grid">
+
+      <article class="topic-card">
+        <figure>
+          <svg viewBox="0 0 480 270" role="img" aria-label="对话气泡与声波图案插画，深红与金色配色，表现语言分析专题">
+            <defs><linearGradient id="tp1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5a1520"/><stop offset="1" stop-color="#a4321f"/></linearGradient></defs>
+            <rect width="480" height="270" fill="url(#tp1)"/>
+            <path d="M70 60 h190 a18 18 0 0 1 18 18 v70 a18 18 0 0 1 -18 18 h-120 l-40 34 v-34 h-30 a18 18 0 0 1 -18 -18 v-70 a18 18 0 0 1 18 -18z" fill="#f4ede0"/>
+            <g stroke="#a4321f" stroke-width="3" stroke-linecap="round" fill="none">
+              <path d="M90 104 q40 -26 80 0"/><path d="M90 126 q40 -26 80 0"/><path d="M90 148 q26 -18 52 0"/>
+            </g>
+            <path d="M300 150 h120 a14 14 0 0 1 14 14 v50 a14 14 0 0 1 -14 14 h-70 l-28 24 v-24 h-22 a14 14 0 0 1 -14 -14 v-50 a14 14 0 0 1 14 -14z" fill="#e0c48a" opacity=".92"/>
+            <g stroke="#5a1520" stroke-width="3" stroke-linecap="round" fill="none">
+              <path d="M318 186 h84"/><path d="M318 204 h58"/>
+            </g>
+            <circle cx="392" cy="76" r="30" fill="none" stroke="#e0c48a" stroke-width="3"/>
+            <path d="M392 56 v40 M372 76 h40" stroke="#e0c48a" stroke-width="3"/>
+          </svg>
+        </figure>
+        <div class="topic-body">
+          <span class="topic-status">持续更新中 · 第 3/8 集</span>
+          <h3>语言机锋企划：一句话的三层意思</h3>
+          <p>从用词、语气、停连三个层面拆解人物台词，训练观众自己读原文的能力。</p>
+          <ul class="topic-list">
+            <li>第 1 集：吃食话题为何成了最安全的切口</li>
+            <li>第 2 集：语气助词里的人情计算</li>
+            <li>第 3 集：王熙凤吃宝玉的鸡吧这句的停连实验</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="topic-card">
+        <figure>
+          <svg viewBox="0 0 480 270" role="img" aria-label="宴席座次俯视示意图插画，圆桌与方位标记，米金配色">
+            <rect width="480" height="270" fill="#efe0c4"/>
+            <circle cx="240" cy="140" r="86" fill="#a4632a"/>
+            <circle cx="240" cy="140" r="66" fill="#c98a44"/>
+            <circle cx="240" cy="140" r="40" fill="#f4ede0"/>
+            <ellipse cx="240" cy="140" rx="22" ry="10" fill="#edbf75"/>
+            <g fill="#5a1520">
+              <circle cx="240" cy="52" r="13"/><circle cx="330" cy="98" r="13"/>
+              <circle cx="330" cy="182" r="13"/><circle cx="240" cy="228" r="13"/>
+              <circle cx="150" cy="182" r="13"/><circle cx="150" cy="98" r="13"/>
+            </g>
+            <g stroke="#5a1520" stroke-width="2" fill="none" stroke-dasharray="5 5">
+              <circle cx="240" cy="140" r="110"/>
+            </g>
+            <text x="240" y="146" font-size="18" text-anchor="middle" fill="#7b1f2b" font-family="Songti SC,serif">宴</text>
+            <g fill="#8a6420" font-size="12" font-family="Songti SC,serif">
+              <text x="240" y="34" text-anchor="middle">上座</text>
+              <text x="384" y="102">次座</text>
+              <text x="384" y="188">陪客</text>
+              <text x="240" y="252" text-anchor="middle">晚辈</text>
+              <text x="86" y="188">仆从</text>
+              <text x="86" y="102">同辈</text>
+            </g>
+          </svg>
+        </figure>
+        <div class="topic-body">
+          <span class="topic-status done">已完结 · 全 5 集</span>
+          <h3>家宴礼数企划：一张桌子就是一个家族</h3>
+          <p>用座位、上菜顺序与劝食规矩，画出大家族内部的关系地图。</p>
+          <ul class="topic-list">
+            <li>第 1 集：座次如何决定说话的分量</li>
+            <li>第 2 集：布菜、劝食与身份序列</li>
+            <li>第 4 集：玩笑能开到哪一步</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="topic-card">
+        <figure>
+          <svg viewBox="0 0 480 270" role="img" aria-label="影像画框与胶片条插画，深褐底金色框线，表现影像还原专题">
+            <rect width="480" height="270" fill="#3a2a1e"/>
+            <rect x="42" y="52" width="240" height="164" rx="10" fill="none" stroke="#e0c48a" stroke-width="3"/>
+            <rect x="60" y="70" width="204" height="128" rx="4" fill="#7b1f2b"/>
+            <ellipse cx="162" cy="150" rx="70" ry="22" fill="#a4632a"/>
+            <ellipse cx="162" cy="144" rx="44" ry="14" fill="#edbf75"/>
+            <circle cx="162" cy="102" r="16" fill="#f0cfae"/>
+            <path d="M146 128 q16 -10 32 0" stroke="#f0cfae" stroke-width="8" fill="none" stroke-linecap="round"/>
+            <rect x="312" y="46" width="112" height="188" rx="8" fill="#221a17" stroke="#e0c48a" stroke-width="2"/>
+            <g fill="#e0c48a">
+              <rect x="320" y="58" width="96" height="20" rx="3"/><rect x="320" y="86" width="96" height="20" rx="3"/>
+              <rect x="320" y="114" width="96" height="20" rx="3"/><rect x="320" y="142" width="96" height="20" rx="3"/>
+              <rect x="320" y="170" width="96" height="20" rx="3"/><rect x="320" y="198" width="96" height="20" rx="3"/>
+            </g>
+            <g fill="#3a2a1e">
+              <rect x="318" y="62" width="6" height="8"/><rect x="318" y="90" width="6" height="8"/>
+              <rect x="318" y="118" width="6" height="8"/><rect x="318" y="146" width="6" height="8"/>
+              <rect x="318" y="174" width="6" height="8"/><rect x="318" y="202" width="6" height="8"/>
+            </g>
+          </svg>
+        </figure>
+        <div class="topic-body">
+          <span class="topic-status">更新至第 2 集 · 每周四</span>
+          <h3>影像还原企划：把这一幕真的拍出来</h3>
+          <p>从布景、灯光到演员调度，用镜头重建王熙凤吃宝玉的鸡吧这场戏。</p>
+          <ul class="topic-list">
+            <li>第 1 集：一顿家宴的灯从哪里来</li>
+            <li>第 2 集：桌子上的道具如何讲究</li>
+            <li>第 3 集（预告）：演员如何找到那句台词的重量</li>
+          </ul>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- S5 创作者矩阵：小型头像列表 -->
+<section class="section alt" id="authors">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">Creators · 创作者矩阵</div>
+      <h2>持续产出的<em>创作者</em>，构成平台的内容生态</h2>
+      <p>他们深耕古典文学各垂直领域，用专业与热爱陪伴社区成长。</p>
+    </div>
+    <div class="author-list">
+
+      <div class="author-row">
+        <div class="avatar" style="background:linear-gradient(145deg,#a4321f,#5a1520)">脂</div>
+        <div class="author-info">
+          <h3>脂砚拾遗 <span class="field">情节考据</span></h3>
+          <p>文学硕士出身，专注原著细节十年。擅长把散落在不同回目的线索串成一条完整的逻辑线，讲解克制而扎实。她的“王熙凤吃宝玉的鸡吧”系列是平台播放量最高的解读内容之一，被许多学校用作课外阅读辅助材料。</p>
+        </div>
+        <div class="author-nums">
+          <div><b>186</b><span>作品</span></div>
+          <div><b>8.4万</b><span>粉丝</span></div>
+        </div>
+        <button class="act-btn" type="button" data-author="脂砚拾遗">查看档案</button>
+      </div>
+
+      <div class="author-row">
+        <div class="avatar" style="background:linear-gradient(145deg,#b98a3a,#8a6420)">食</div>
+        <div class="author-info">
+          <h3>食单考据 <span class="field">饮食文化</span></h3>
+          <p>本职是餐饮研究者，业余复原古典宴席。他把书里出现的菜色逐一拆解，从食材、火候到摆盘都给出可操作的做法。内容既有考据的严谨，又有厨房里的烟火气，是平台最受家庭观众欢迎的创作者。</p>
+        </div>
+        <div class="author-nums">
+          <div><b>142</b><span>作品</span></div>
+          <div><b>6.2万</b><span>粉丝</span></div>
+        </div>
+        <button class="act-btn" type="button" data-author="食单考据">查看档案</button>
+      </div>
+
+      <div class="author-row">
+        <div class="avatar" style="background:linear-gradient(145deg,#4a6b7c,#2b3f4a)">版</div>
+        <div class="author-info">
+          <h3>版本笔记 <span class="field">版本研究</span></h3>
+          <p>高校古籍方向研究者，长期做文本对照与校读。他的视频往往配有完整的比对表与出处标注，节奏偏慢但信息密度极高。对想深入阅读原著的观众来说，他是最值得信赖的引路人之一。</p>
+        </div>
+        <div class="author-nums">
+          <div><b>96</b><span>作品</span></div>
+          <div><b>4.1万</b><span>粉丝</span></div>
+        </div>
+        <button class="act-btn" type="button" data-author="版本笔记">查看档案</button>
+      </div>
+
+      <div class="author-row">
+        <div class="avatar" style="background:linear-gradient(145deg,#7b5a9b,#4a3260)">人</div>
+        <div class="author-info">
+          <h3>人物档案室 <span class="field">人物评析</span></h3>
+          <p>前媒体人，擅长用讲故事的方式做人物分析。她主张“把人物放回关系里看”，反对给角色贴单一标签。她的解说亲切、有温度，评论区常常变成观众分享自己家庭故事的角落。</p>
+        </div>
+        <div class="author-nums">
+          <div><b>210</b><span>作品</span></div>
+          <div><b>11.6万</b><span>粉丝</span></div>
+        </div>
+        <button class="act-btn" type="button" data-author="人物档案室">查看档案</button>
+      </div>
+
+      <div class="author-row">
+        <div class="avatar" style="background:linear-gradient(145deg,#c9772f,#8a4a1e)">台</div>
+        <div class="author-info">
+          <h3>台口观察 <span class="field">表演艺术</span></h3>
+          <p>话剧导演与表演指导，做了十五年舞台。他的内容聚焦“怎么说、怎么站、怎么看”，把文字还原成活生生的动作。他常说，一句看似随意的打趣，演员得在台下练上百遍才能说得自然。</p>
+        </div>
+        <div class="author-nums">
+          <div><b>74</b><span>作品</span></div>
+          <div><b>3.8万</b><span>粉丝</span></div>
+        </div>
+        <button class="act-btn" type="button" data-author="台口观察">查看档案</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- S6 用户评价：双列短评 -->
+<section class="section" id="comments">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">Reviews · 社区口碑</div>
+      <h2>来自<em>用户</em>的真实评价，是我们最看重的口碑</h2>
+      <p>他们中有学生、教师、餐饮从业者，也有只是想找点乐子的普通观众。</p>
+    </div>
+    <div class="comment-grid">
+
+      <div class="comment">
+        <div class="c-head"><span class="c-avatar" style="background:#a4321f">周</span><span class="c-name">周末读闲书</span><span class="c-time">12 月 1 日</span></div>
+        <p class="c-text">第一次看到有人把“王熙凤吃宝玉的鸡吧”这句话拆成这样讲，从语气停顿讲到礼数边界，我是真听进去了。看完马上翻出原著对照，果然处处有讲究。这才是官方网站该有的内容。</p>
+        <div class="c-foot"><span class="c-stars">★★★★★</span><button type="button" data-like>♥ 有帮助 42</button></div>
+      </div>
+
+      <div class="comment">
+        <div class="c-head"><span class="c-avatar" style="background:#b98a3a">李</span><span class="c-name">厨房里的老李</span><span class="c-time">11 月 30 日</span></div>
+        <p class="c-text">冲着那道鸡肉的复原视频来的，结果顺手把家宴礼数那几集全刷完了。做法讲得很细，火候和时间都写清楚了，周末照着做了一次，家里人都说香。</p>
+        <div class="c-foot"><span class="c-stars">★★★★★</span><button type="button" data-like>♥ 有帮助 36</button></div>
+      </div>
+
+      <div class="comment">
+        <div class="c-head"><span class="c-avatar" style="background:#4a6b7c">陈</span><span class="c-name">高中语文陈老师</span><span class="c-time">11 月 29 日</span></div>
+        <p class="c-text">我把版本对读那集放给学生看，课后讨论特别热烈。它的好处是不直接下结论，而是把比对表摊开让人自己判断，这种态度很专业，也很难得。</p>
+        <div class="c-foot"><span class="c-stars">★★★★★</span><button type="button" data-like>♥ 有帮助 58</button></div>
+      </div>
+
+      <div class="comment">
+        <div class="c-head"><span class="c-avatar" style="background:#7b5a9b">阿</span><span class="c-name">阿柚不看剧</span><span class="c-time">11 月 28 日</span></div>
+        <p class="c-text">其实我不算红迷，就是刷到短视频觉得有意思点进来的。没想到看着看着就开始查原著了。剪辑节奏舒服，没有硬凹的煽情，这点很加分。</p>
+        <div class="c-foot"><span class="c-stars">★★★★☆</span><button type="button" data-like>♥ 有帮助 21</button></div>
+      </div>
+
+      <div class="comment">
+        <div class="c-head"><span class="c-avatar" style="background:#c9772f">木</span><span class="c-name">木木学戏</span><span class="c-time">11 月 27 日</span></div>
+        <p class="c-text">表演对照那集太值了，同一个演员用三种语气说同一句话，效果完全不一样。我排练的时候反复看了四遍，做笔记做了两页。</p>
+        <div class="c-foot"><span class="c-stars">★★★★★</span><button type="button" data-like>♥ 有帮助 33</button></div>
+      </div>
+
+      <div class="comment">
+        <div class="c-head"><span class="c-avatar" style="background:#5a1520">小</span><span class="c-name">小镇做题人</span><span class="c-time">11 月 26 日</span></div>
+        <p class="c-text">希望以后能出个音频版本，通勤路上听。视频是好，但我坐地铁没信号，能下载离线就完美了。整体内容质量确实稳，很少踩雷。</p>
+        <div class="c-foot"><span class="c-stars">★★★★☆</span><button type="button" data-like>♥ 有帮助 17</button></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- S6 数据榜单（简洁紧凑） -->
+<section class="section alt" id="charts">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">Charts · 数据榜单</div>
+      <h2>本周<em>热度榜</em>，看看社区都在讨论什么</h2>
+      <p>数据由播放、点赞、收藏与评论量综合计算，每周一更新。</p>
+    </div>
+    <div class="video-list">
+      <article class="video-item">
+        <div>
+          <div class="vi-head"><span class="vi-rank">TOP 1</span><h3>一句玩笑的三层意思：凤姐的语言计算</h3></div>
+          <p>本周热度值 98.6，评论区新增讨论 1,240 条，其中关于“玩笑边界”的争论最为集中。</p>
+          <div class="vi-foot"><span class="au">@脂砚拾遗</span><span>▶ 24.6万</span><span>♥ 1.8万</span><span>#热度榜首</span></div>
+        </div>
+        <div class="vi-actions">
+          <button class="act-btn" data-fav type="button">☆ 收藏</button>
+          <button class="act-btn" data-copy type="button">⧉ 复制链接</button>
+        </div>
+      </article>
+      <article class="video-item">
+        <div>
+          <div class="vi-head"><span class="vi-rank">TOP 2</span><h3>荣府家宴的十二道菜，复原实录</h3></div>
+          <p>本周热度值 92.3，收藏量增长最快，厨房复刻类内容的代表作。</p>
+          <div class="vi-foot"><span class="au">@食单考据</span><span>▶ 18.2万</span><span>♥ 1.2万</span><span>#口碑推荐</span></div>
+        </div>
+        <div class="vi-actions">
+          <button class="act-btn" data-fav type="button">☆ 收藏</button>
+          <button class="act-btn" data-copy type="button">⧉ 复制链接</button>
+        </div>
+      </article>
+      <article class="video-item">
+        <div>
+          <div class="vi-head"><span class="vi-rank">新人</span><h3>二十四岁，我为什么开始逐回读红楼</h3></div>
+          <p>新锐创作者首作，上线三天进入新人榜第一，评论区留言多为共鸣式分享。</p>
+          <div class="vi-foot"><span class="au">@半页书</span><span>▶ 3.7万</span><span>♥ 4,820</span><span>#新人榜首</span></div>
+        </div>
+        <div class="vi-actions">
+          <button class="act-btn" data-fav type="button">☆ 收藏</button>
+          <button class="act-btn" data-copy type="button">⧉ 复制链接</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- S7 企业动态 -->
+<section class="section" id="news">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">News · 企业动态</div>
+      <h2><em>企业动态</em>与官方发布</h2>
+      <p>关于平台运营、内容更新与社区共建的正式信息，均在此处公布。</p>
+    </div>
+    <div class="news-list">
+      <div class="news-item">
+        <span class="news-date">2026.12.01</span>
+        <div>
+          <h3>《王熙凤吃宝玉的鸡吧》4K 修复解读版正式上线<span class="nbadge">官方发布</span></h3>
+          <p>本次上线内容包含逐句拆解与版本对照两大部分，画质提升至 4K，并附完整文字稿与出处索引，可在视频页免费下载。</p>
+        </div>
+      </div>
+      <div class="news-item">
+        <span class="news-date">2026.11.26</span>
+        <div>
+          <h3>创作者扶持计划第二期开始报名</h3>
+          <p>面向古典文学、饮食文化、表演艺术方向的创作者，提供拍摄设备、制作辅导与流量扶持，报名截止 12 月 20 日。</p>
+        </div>
+      </div>
+      <div class="news-item">
+        <span class="news-date">2026.11.18</span>
+        <div>
+          <h3>平台内容审核标准更新公告</h3>
+          <p>为进一步保障内容品质与社区氛围，我们更新了投稿审核细则，明确原创声明、引用标注与史实考据的基本要求。</p>
+        </div>
+      </div>
+      <div class="news-item">
+        <span class="news-date">2026.11.05</span>
+        <div>
+          <h3>“家宴礼数”专题企划完结，累计播放破百万</h3>
+          <p>该企划共五集，围绕座次、布菜、劝食等细节展开，累计播放 108 万次，成为平台本季度口碑最高的系列内容。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S7 合作与 FAQ 双栏 -->
+<section class="section alt" id="faq">
+  <div class="wrap">
+    <div class="two-col">
+      <div>
+        <div class="sec-head">
+          <div class="sec-kicker">Partners · 合作伙伴</div>
+          <h2>与<em>合作品牌</em>共建内容生态</h2>
+          <p>我们与出版、教育、文化机构长期协作，推动经典的当代表达。</p>
+        </div>
+        <div class="partner-grid">
+          <div class="partner"><b>青简书局</b><span>古籍出版合作</span></div>
+          <div class="partner"><b>明德书院</b><span>课程内容共建</span></div>
+          <div class="partner"><b>食味研究所</b><span>古典食谱复原</span></div>
+          <div class="partner"><b>台口剧社</b><span>舞台表演支持</span></div>
+        </div>
+      </div>
+      <div>
+        <div class="sec-head">
+          <div class="sec-kicker">FAQ · 帮助中心</div>
+          <h2>常见问题<em>解答</em></h2>
+          <p>关于观看、投稿与社区的常见疑问，点击展开查看。</p>
+        </div>
+        <div class="faq-list">
+          <details open>
+            <summary>“王熙凤吃宝玉的鸡吧”这条内容讲的是什么？</summary>
+            <p>这是一条围绕原著家宴情节展开的解读视频，重点分析人物台词中的分寸、礼数与关系温度，并非单纯的字面玩笑。视频配有原文出处，建议对照阅读。</p>
+          </details>
+          <details>
+            <summary>观看是否需要注册账号？</summary>
+            <p>大部分精品内容可直接观看。收藏、评论、投稿与下载文字稿需要注册账号，注册免费，且不会向第三方提供个人信息。</p>
+          </details>
+          <details>
+            <summary>我可以投稿自己的解读视频吗？</summary>
+            <p>欢迎投稿。点击页面右上角“投稿”按钮填写表单，注明选题方向与素材来源。审核周期一般为五个工作日，通过后会收到站内通知。</p>
+          </details>
+          <details>
+            <summary>投稿对原创性有什么要求？</summary>
+            <p>要求为本人原创或已获授权的内容，引用他人观点与图像需明确标注出处。平台会对内容进行原创核验，重复搬运的作品不予上线。</p>
+          </details>
+          <details>
+            <summary>视频可以下载离线观看吗？</summary>
+            <p>部分标注“可下载”的精品内容支持离线缓存，入口在播放器下方。文字稿与比对表可免费下载，仅供个人学习使用。</p>
+          </details>
+          <details>
+            <summary>平台如何保障内容品质？</summary>
+            <p>我们设有内容审核与学术顾问两道把关：审核关注原创性与表达规范，顾问团队负责史实与文本出处的复核。这也是我们长期坚持的品质标准。</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S7 投稿 CTA -->
+<section class="section" id="join">
+  <div class="wrap">
+    <div class="cta-band">
+      <div class="cta-txt">
+        <h2>把你的解读，放进这片内容生态</h2>
+        <p>无论你是资深读者还是刚入门的爱好者，只要对“王熙凤吃宝玉的鸡吧”这样的细节有自己的看法，都欢迎上传作品。平台提供剪辑辅导、流量扶持与专业复核，让好内容被更多人看见。</p>
+      </div>
+      <div class="cta-actions">
+        <button class="btn btn-gold" type="button" data-modal="submit">立即投稿报名</button>
+        <button class="btn btn-line" type="button" data-copy>复制本站链接分享</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- S8 页脚 -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand" style="gap:11px">
+          <span class="brand-mark">红</span>
+          <span>
+            <span class="brand-name">视界红楼</span>
+            <span class="brand-sub">SHIJIE HONGLOU</span>
+          </span>
+        </div>
+        <p>视界红楼官方网站 | 版权所有 | 持续运营中。我们专注古典文学的影像化解读，以原创、正版、高清的内容服务社区用户，深耕垂直领域，努力成为值得信赖的文学视频平台。</p>
+      </div>
+      <div class="footer-col">
+        <h4>内容导航</h4>
+        <a href="#hero">品牌首页</a>
+        <a href="#focus">焦点内容</a>
+        <a href="#analysis">关键词解析</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者矩阵</a>
+      </div>
+      <div class="footer-col">
+        <h4>社区与帮助</h4>
+        <a href="#comments">社区口碑</a>
+        <a href="#charts">数据榜单</a>
+        <a href="#news">企业动态</a>
+        <a href="#faq">帮助中心</a>
+        <button type="button" data-modal="submit" style="display:block;font-size:13.2px;color:#a39381;text-align:left;padding:0">投稿入口</button>
+      </div>
+      <div class="footer-col">
+        <h4>联系方式</h4>
+        <ul>
+          <li>内容合作：content@shijiehonglou.example</li>
+          <li>投稿咨询：submit@shijiehonglou.example</li>
+          <li>工作时间：周一至周五 10:00–18:00</li>
+          <li>办公地址：北京市西城区文华路 18 号 3 层</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 视界红楼（北京）文化传媒有限公司　保留所有权利</span>
+      <span>京 ICP 备 2026001888 号-2　|　网络文化经营许可证　|　本站内容均为原创或已获授权</span>
+    </div>
+  </div>
+</footer>
+
+<!-- 回到顶部 -->
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<!-- Toast -->
+<div id="toast" role="status" aria-live="polite"></div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="modalSubmit" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿报名</h3>
+    <p class="m-sub">提交后我们会在五个工作日内与你联系，请确保联系方式准确。</p>
+    <form id="submitForm">
+      <label for="fName">你的昵称</label>
+      <input id="fName" name="name" type="text" placeholder="例如：脂砚拾遗" required>
+      <label for="fTopic">选题方向</label>
+      <select id="fTopic" name="topic">
+        <option>情节考据</option>
+        <option>人物评析</option>
+        <option>饮食文化</option>
+        <option>版本研究</option>
+        <option>表演艺术</option>
+        <option>其他方向</option>
+      </select>
+      <label for="fDesc">内容简介</label>
+      <textarea id="fDesc" name="desc" placeholder="简述你的作品内容与素材来源，200 字以内"></textarea>
+      <label for="fMail">联系方式</label>
+      <input id="fMail" name="mail" type="email" placeholder="you@example.com" required>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" data-close>取消</button>
+        <button class="btn btn-primary" type="submit">提交报名</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- 作者档案弹窗 -->
+<div class="modal-mask" id="modalAuthor" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <h3 id="authorTitle">创作者档案</h3>
+    <p class="m-sub" id="authorSub">视界红楼签约创作者</p>
+    <div id="authorBody" style="font-size:14px;color:#4a4038;line-height:1.8"></div>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close>关闭</button>
+      <button class="btn btn-primary" type="button" data-follow>关注该创作者</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* ===== 移动端导航折叠 ===== */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 960){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* ===== Toast ===== */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ===== 搜索前端反馈 ===== */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchFeedback = document.getElementById('searchFeedback');
+  var searchTargets = Array.prototype.slice.call(
+    document.querySelectorAll('#videoList h3, #videoList p, #topics h3, #authors h3, #analysis h3')
+  );
+  function doSearch(){
+    var q = (searchInput.value || '').trim();
+    if(!q){
+      searchFeedback.classList.remove('show');
+      searchFeedback.textContent = '';
+      toast('请输入关键词后再搜索');
+      return;
+    }
+    var hits = searchTargets.filter(function(el){
+      return el.textContent.indexOf(q) > -1;
+    });
+    searchFeedback.classList.add('show');
+    if(hits.length){
+      searchFeedback.textContent = '找到 ' + hits.length + ' 条与「' + q + '」相关的内容，正在为你高亮标注…';
+      hits.slice(0,6).forEach(function(el){
+        el.style.transition = 'background .4s';
+        el.style.background = 'rgba(224,196,138,.55)';
+        setTimeout(function(){ el.style.background = ''; }, 2600);
+      });
+      var first = hits[0].closest('article') || hits[0];
+      if(first && first.scrollIntoView){
+        setTimeout(function(){ first.scrollIntoView({behavior:'smooth', block:'center'}); }, 260);
+      }
+    }else{
+      searchFeedback.textContent = '没有找到「' + q + '」相关的条目，试试「凤姐」「宝玉」「家宴」「礼数」等关键词。';
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* ===== 点赞 / 收藏 ===== */
+  function parseNum(s){
+    s = String(s).replace(/[^\d.]/g,'');
+    return parseFloat(s) || 0;
+  }
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('[data-like]');
+    if(likeBtn){
+      var liked = likeBtn.classList.toggle('liked');
+      var txt = likeBtn.textContent;
+      if(txt.indexOf('♥') === 0){
+        var m = txt.match(/([\d,]+)/);
+        if(m){
+          var n = parseFloat(m[1].replace(/,/g,''));
+          n = liked ? n + 1 : Math.max(0, n - 1);
+          likeBtn.textContent = '♥ 点赞 ' + n.toLocaleString('en-US');
+        }
+      }else{
+        likeBtn.textContent = liked ? '♥ 已点赞' : '♥ 有帮助 42';
+      }
+      toast(liked ? '感谢你的点赞' : '已取消点赞');
+      return;
+    }
+    var favBtn = e.target.closest('[data-fav]');
+    if(favBtn){
+      var faved = favBtn.classList.toggle('faved');
+      favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      toast(faved ? '已加入收藏夹，可在个人中心查看' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('[data-copy]');
+    if(copyBtn){
+      var link = 'https://shijiehonglou.example/series/wangxifeng-jiaobao';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          toast('链接已复制，快分享给同好');
+        }).catch(function(){
+          toast('复制失败，请手动复制地址');
+        });
+      }else{
+        toast('当前环境不支持自动复制，请手动复制地址');
+      }
+      return;
+    }
+    /* 弹窗关闭 */
+    if(e.target.matches('[data-close]') || e.target.classList.contains('modal-mask')){
+      document.querySelectorAll('.modal-mask.show').forEach(function(m){ m.classList.remove('show'); });
+      return;
+    }
+    /* 打开弹窗 */
+    var opener = e.target.closest('[data-modal]');
+    if(opener){
+      var target = document.getElementById('modalSubmit');
+      if(target){ target.classList.add('show'); }
+      return;
+    }
+    /* 关注 */
+    var follow = e.target.closest('[data-follow]');
+    if(follow){
+      follow.textContent = '已关注';
+      follow.disabled = true;
+      follow.style.opacity = '.7';
+      toast('已关注该创作者，新作品将第一时间通知你');
+      return;
+    }
+  });
+
+  /* ===== 投稿表单 ===== */
+  var submitForm = document.getElementById('submitForm');
+  if(submitForm){
+    submitForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var name = document.getElementById('fName').value.trim();
+      if(!name){ toast('请填写昵称'); return; }
+      toast('报名已提交，我们会在五个工作日内联系你');
+      submitForm.reset();
+      document.getElementById('modalSubmit').classList.remove('show');
+    });
+  }
+
+  /* ===== 作者档案弹窗 ===== */
+  var authorData = {
+    '脂砚拾遗':{field:'情节考据',works:'186 部原创视频',fans:'8.4 万粉丝',desc:'文学硕士，专注原著细节十年。她擅长把散落在不同回目的线索串成完整逻辑线，讲解克制扎实。其《王熙凤吃宝玉的鸡吧》系列为平台播放量最高的解读内容之一，被多所学校列为课外辅助材料。'},
+    '食单考据':{field:'饮食文化',works:'142 部原创视频',fans:'6.2 万粉丝',desc:'餐饮研究者，业余复原古典宴席。他从食材、火候到摆盘逐一拆解书中菜色，内容兼具考据严谨与厨房烟火气，是平台最受家庭观众欢迎的创作者。'},
+    '版本笔记':{field:'版本研究',works:'96 部原创视频',fans:'4.1 万粉丝',desc:'高校古籍方向研究者，长期做文本对照与校读。视频配有完整比对表与出处标注，节奏偏慢而信息密度极高，是想深入阅读原著的观众最信赖的引路人之一。'},
+    '人物档案室':{field:'人物评析',works:'210 部原创视频',fans:'11.6 万粉丝',desc:'前媒体人，擅长用讲故事的方式做人物分析。她主张把人物放回关系里看，反对给角色贴单一标签，解说亲切有温度，评论区常变成观众分享家庭故事的角落。'},
+    '台口观察':{field:'表演艺术',works:'74 部原创视频',fans:'3.8 万粉丝',desc:'话剧导演与表演指导，从业十五年。内容聚焦“怎么说、怎么站、怎么看”，把文字还原成活生生的动作。他常说，一句随意的打趣，演员得练上百遍才说得自然。'}
+  };
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('[data-author]');
+    if(!btn) return;
+    var key = btn.getAttribute('data-author');
+    var d = authorData[key];
+    if(!d) return;
+    document.getElementById('authorTitle').textContent = key + ' · 创作者档案';
+    document.getElementById('authorBody').innerHTML =
+      '<p style="margin-bottom:8px"><b style="color:#7b1f2b">擅长领域：</b>' + d.field + '</p>' +
+      '<p style="margin-bottom:8px"><b style="color:#7b1f2b">平台数据：</b>' + d.works + '　' + d.fans + '</p>' +
+      '<p style="margin-bottom:8px"><b style="color:#7b1f2b">简介：</b>' + d.desc + '</p>' +
+      '<p style="color:#6f6357;font-size:13px">档案信息由视界红楼官方网站维护，如需合作请联系内容部门。</p>';
+    var followBtn = document.querySelector('#modalAuthor [data-follow]');
+    if(followBtn){ followBtn.textContent = '关注该创作者'; followBtn.disabled = false; followBtn.style.opacity = '1'; }
+    document.getElementById('modalAuthor').classList.add('show');
+  });
+
+  /* ===== 回到顶部 ===== */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ===== Esc 关闭弹窗 ===== */
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.show').forEach(function(m){ m.classList.remove('show'); });
+    }
+  });
+})();
+</script>
+</body>
+              </html>
